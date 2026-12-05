@@ -1,0 +1,13 @@
+INDUSTRIALGUARD AI - EDA SUMMARY
+==================================================
+
+Total Machines: 10000
+Normal Machines: 9661
+Failed Machines: 339
+Overall Failure Rate: 3.39%
+
+Failure Rate by Machine Type:
+Type
+H    2.09
+L    3.92
+M    2.77
