@@ -1,0 +1,44 @@
+INDUSTRIALGUARD AI - EDA FINDINGS REPORT
+============================================================
+
+1. MACHINE FAILURE SUMMARY
+----------------------------------------
+Total Machines: 10000
+Normal Machines: 9661
+Failed Machines: 339
+Failure Rate: 3.39%
+
+2. FAILURE RATE BY MACHINE TYPE
+----------------------------------------
+      count  sum  mean  Failure Rate (%)
+Type                                    
+H      1003   21  0.02              2.09
+L      6000  235  0.04              3.92
+M      2997   83  0.03              2.77
+
+3. FAILURE MODE COUNTS
+----------------------------------------
+HDF    115
+OSF     98
+PWF     95
+TWF     46
+RNF     19
+
+Note: Failure mode counts may overlap.
+
+4. SENSOR AVERAGES BY MACHINE FAILURE
+----------------------------------------
+                 Air temperature [K]  Process temperature [K]  Rotational speed [rpm]  Torque [Nm]  Tool wear [min]
+Machine failure                                                                                                    
+0                             299.97                   310.00                 1540.26        39.63           106.69
+1                             300.89                   310.29                 1496.49        50.17           143.78
+
+5. SENSOR CORRELATION WITH MACHINE FAILURE
+----------------------------------------
+Torque [Nm]                0.191
+Tool wear [min]            0.105
+Air temperature [K]        0.083
+Process temperature [K]    0.036
+Rotational speed [rpm]    -0.044
+
+END OF REPORT
