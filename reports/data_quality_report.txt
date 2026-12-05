@@ -1,0 +1,77 @@
+INDUSTRIALGUARD AI - DATA QUALITY REPORT
+============================================================
+
+Total Records: 10000
+Total Columns: 14
+
+DATA TYPES
+UDI                          int64
+Product ID                     str
+Type                           str
+Air temperature [K]        float64
+Process temperature [K]    float64
+Rotational speed [rpm]       int64
+Torque [Nm]                float64
+Tool wear [min]              int64
+Machine failure              int64
+TWF                          int64
+HDF                          int64
+PWF                          int64
+OSF                          int64
+RNF                          int64
+dtype: object
+
+MISSING VALUES
+UDI                        0
+Product ID                 0
+Type                       0
+Air temperature [K]        0
+Process temperature [K]    0
+Rotational speed [rpm]     0
+Torque [Nm]                0
+Tool wear [min]            0
+Machine failure            0
+TWF                        0
+HDF                        0
+PWF                        0
+OSF                        0
+RNF                        0
+dtype: int64
+
+DUPLICATE ROWS
+0
+
+STATISTICAL SUMMARY
+            UDI  Air temperature [K]  ...       OSF       RNF
+count  10000.00              10000.0  ...  10000.00  10000.00
+mean    5000.50                300.0  ...      0.01      0.00
+std     2886.90                  2.0  ...      0.10      0.04
+min        1.00                295.3  ...      0.00      0.00
+25%     2500.75                298.3  ...      0.00      0.00
+50%     5000.50                300.1  ...      0.00      0.00
+75%     7500.25                301.5  ...      0.00      0.00
+max    10000.00                304.5  ...      1.00      1.00
+
+[8 rows x 12 columns]
+
+MACHINE FAILURE DISTRIBUTION
+Machine failure
+0    9661
+1     339
+Name: count, dtype: int64
+
+UNIQUE VALUES
+UDI: 10000
+Product ID: 10000
+Type: 3
+Air temperature [K]: 93
+Process temperature [K]: 82
+Rotational speed [rpm]: 941
+Torque [Nm]: 577
+Tool wear [min]: 246
+Machine failure: 2
+TWF: 2
+HDF: 2
+PWF: 2
+OSF: 2
+RNF: 2
