@@ -1,0 +1,53 @@
+
+INDUSTRIALGUARD AI
+THRESHOLD OPTIMIZATION REPORT
+========================================
+
+DATA SPLIT
+----------------------------------------
+Training Records: 6000
+Validation Records: 2000
+Testing Records: 2000
+
+Training + Validation Records: 8000
+
+THRESHOLD SELECTION
+----------------------------------------
+Selected Threshold: 0.08
+Selection Rule: Highest precision among thresholds with validation recall >= 0.90
+
+Validation Precision: 0.2756
+Validation Recall: 0.9118
+Validation F1 Score: 0.4232
+
+FINAL TEST PERFORMANCE
+----------------------------------------
+Accuracy: 0.9245
+Precision: 0.3014
+Recall: 0.9265
+F1 Score: 0.4549
+ROC-AUC: 0.9747
+PR-AUC: 0.8871
+Specificity: 0.9244
+
+CONFUSION MATRIX
+----------------------------------------
+True Negatives: 1786
+False Positives: 146
+False Negatives: 5
+True Positives: 63
+
+BUSINESS INTERPRETATION
+----------------------------------------
+Machines correctly identified as normal: 1786
+Machines incorrectly flagged for maintenance: 146
+Failed machines missed by the model: 5
+Failed machines correctly detected: 63
+
+NOTE:
+The selected threshold was chosen using validation data.
+The final test set was not used for threshold selection.
+
+The AI4I 2020 dataset is synthetic.
+These results do not guarantee real-world industrial performance.
+External validation is required before deployment.
